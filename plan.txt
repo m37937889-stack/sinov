@@ -1,0 +1,38 @@
+Toshkent Xalqaro Aeroporti (TAS) uchun zamonaviy, mobil moslashuvchan (Mobile-First), bitta HTML faylga jamlangan (index.html) interaktiv veb-sayt yaratib ber. Sayt Tailwind CSS va Vanilla JavaScript asosida ishlasin, dizayni toza, tezkor va foydalanuvchiga qulay bo‘lsin.
+
+Saytda quyidagi bo‘lim va funksiyalar bo‘lishi shart:
+
+1. Yuqori qulaylik (Accessibility) va bildirishnomalar paneli:
+- Jonli soat, aeroport kodi (TAS • Toshkent) va ob-havo ko‘rsatkichi.
+- Shrift o‘lchamini kattalashtirish tugmalari (A, A+, A++).
+- Yuqori kontrastli rejim (qora fon, sariq/moviy matn) tugmasi.
+- Til almashtirgich (UZ / RU / EN) — asosiy sarlavha, menyu va matnlarni dinamik o‘zgartirsin.
+- Yopiladigan muhim bildirishnoma (alert banner) lentasi.
+
+2. Bosh sahifa (Hero) va tezkor reys qidiruvi:
+- Reys raqami, shahar yoki aviakompaniya bo‘yicha yozish bilanoq pastda jonli natija chiqaruvchi tezkor qidiruv oynasi.
+- Tezkor tugmalar: Terminal xaritasi, Avtoturargoh, Bagaj qoidalari, 24/7 Call-center.
+
+3. Jonli reyslar jadvali (FIDS):
+- "Uchish (Departures)" va "Qo‘nish (Arrivals)" bo‘limlari.
+- Filtrlar: reys raqami/shahar qidiruvi, aviakompaniya, terminal (T2/T3) va vaqt oralig‘i (06:00–12:00, 12:00–18:00, 18:00–23:59).
+- Holat belgilari ("Ro‘yxatdan o‘tish ochiq", "Kechikkan", "Havo bo‘ylab", "Qo‘ndi", "Vaqtida").
+- Har bir reys qatoriga bosilganda modal oyna ochilib, unda terminal, darvoza (Gate), bagaj lentasi va holat tarixi (Timeline) ko‘rsatilsin.
+
+4. Yo‘lovchilar uchun qo‘llanma:
+- 4 ta asosiy karta: Ro‘yxatdan o‘tish vaqtlari, Xavfsizlik va Bojxona, Bagaj qoidalari (Lost & Found raqami bilan), Maxsus ehtiyojli va Tranzit yo‘lovchilar.
+
+5. Aeroportda, Terminal xaritasi, Parking va Transport:
+- Interaktiv SVG terminal xaritasi (Gate B1–B5, Duty-Free, VIP/CIP Lounge, Kafelar, Tibbiyot punkti va Valyuta, Pasport nazorati). Hududlarga bosilganda pastdagi ma’lumot oynasida tavsifi chiqsin.
+- Avtoturargoh (Parking) bloki: bo‘sh joylar soni, tariflar va onlayn bron qilish modal oynasi (avtomobil raqami va zona tanlash).
+- Shahar markaziga transport (avtobus, rasmiy taksi, avtomobil ijarasi).
+
+6. Aviakompaniyalar, Biznes (B2B), FAQ va Murojaat formasi:
+- Aviakompaniyalar ro‘yxati va aloqa raqamlari.
+- Biznes va hamkorlar bo‘limi (reklama, tijorat ijarasi, tenderlar, ground handling).
+- Tez-tez beriladigan savollar (accordion / details) va yuborilganda tasdiq xabari chiqaruvchi fikr-mulohaza formasi.
+
+Barcha kodni bitta to‘liq `index.html` fayli ko‘rinishida yozib ber.
+Toshkent Xalqaro Aeroporti (TAS) uchun Tailwind CSS va JavaScript asosida bitta index.html faylida tayyor veb-sayt yarat.
+ Unda UZ/RU/EN til almashtirgich, shrift kattalashtirish (A/A+/A++) va yuqori kontrast rejimi bo‘lsin. Bosh sahifada reys raqami yoki
+  shahar bo‘yicha jonli qidiruv, pastda Uchish/Qo‘nish tablosi (filtrlar va reys ustiga bosilganda darvoza, bagaj lentasi va holat tarixi chiqadigan modal bilan), Yo‘lovchilar qo‘llanmasi, interaktiv SVG terminal xaritasi, Parking bron oynasi, transport, aviakompaniyalar, B2B bo‘limi, FAQ va murojaat formasi bo‘lsin.
